@@ -1,4 +1,4 @@
-# Práctica DWEC – Formulario con Bootstrap
+# Práctica AEE. Creación de un formulario completo para una aplicación de resgistro de eventos - Marco Antonio Ochavo Fernández
 
 Esta práctica consiste en crear un formulario completo para el registro de asistentes a un evento.  
 El formulario está hecho con HTML, PHP y Bootstrap, y al enviarlo muestra un pequeño resumen con los datos introducidos.
